@@ -6,8 +6,9 @@
 
 Conversation v1.1.0 is published at frozen source `f1c8621810c8c121c1aafc8e5a342d6626c4b843`; the TAR, lock, sidecar and all 156 payload hashes were verified from a fresh download. The source includes the approved fast-uri 3.1.9 correction and passing source/extracted tests and online audits. The original synthetic candidate keeps its immutable candidate metadata; v1.0 artifacts are unchanged.
 
-This is the published release/evidence branch. The tag remains fixed at
-`f1c8621`; later documentation commits do not retarget or rebuild that release.
+This checkout contains the published release tooling and evidence. The
+maintainer authorized coordinated integration on 2026-11-23. The release tag
+remains fixed at `f1c8621`; integration does not rebuild or retarget it.
 
 Derived from the [local specification index](.ai/specs/README.md) and
 [root workspace authority](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/workspace-state.md).

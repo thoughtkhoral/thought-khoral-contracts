@@ -8,8 +8,9 @@ current documentation contract, not a new runtime or release decision.
 
 ## Checkout applicability
 
-This is the published release/evidence branch. The tag remains fixed at
-`f1c8621`; later documentation commits do not retarget or rebuild that release.
+This checkout contains the published release tooling and evidence. The
+maintainer authorized coordinated integration on 2026-11-23. The release tag
+remains fixed at `f1c8621`; integration does not rebuild or retarget it.
 
 The [workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/workspace-status.md)
 identifies canonical mains, prepared branches, published artifacts and exact
