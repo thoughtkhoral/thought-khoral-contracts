@@ -24,6 +24,10 @@ apply. Documentation cannot approve implementation, publication or activation.
 
 ## Acceptance criteria
 
+- Distinguish the unreleased Pi room-text-turn profile on
+  `pi-room-contract` from the published room and Codex conversation
+  contracts. Describe the schema and its broker-owned semantics only in
+  checkouts that contain the profile.
 - Update applicable documentation specs and accepted evidence first, then
   maintain these authored Markdown pages. CI validates; it does not generate
   prose or rewrite specifications.

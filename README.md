@@ -1,5 +1,12 @@
 # ThoughtKhoral contracts
 
+## Implementation status
+
+The released room and Codex conversation artifacts govern canonical
+consumers. The separate Pi room-text-turn profile is on the local
+`pi-room-contract` candidate.
+[Project specifications](.ai/specs/README.md#current-applicability) · [Documentation index](docs/README.md)
+
 [Project documentation](docs/README.md) · [Documentation requirements](.ai/specs/what/public-documentation.md)
 
 ## Current workspace context — 2026-11-20

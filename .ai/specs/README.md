@@ -1,5 +1,12 @@
 # ThoughtKhoral contracts specifications
 
+## Current applicability
+
+The released room and Codex artifacts remain the canonical compatibility
+baselines. The unreleased Pi room-text-turn schema is on local branch
+`pi-room-contract`.
+[Workspace source and acceptance map](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/workspace-state.md)
+
 ## Current workspace state — 2026-11-20
 
 Conversation v1.1.0 is published at frozen source `f1c8621810c8c121c1aafc8e5a342d6626c4b843`; the TAR, lock, sidecar and all 156 payload hashes were verified from a fresh download. The source includes the approved fast-uri 3.1.9 correction and passing source/extracted tests and online audits. The original synthetic candidate keeps its immutable candidate metadata; v1.0 artifacts are unchanged.
