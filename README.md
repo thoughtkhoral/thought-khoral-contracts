@@ -1,5 +1,13 @@
 # ThoughtKhoral contracts
 
+## Implementation status
+
+The `pi-room-contract` candidate defines the unreleased Pi room-text-turn
+profile. It covers submission, reservation, frozen room context and terminal
+result. Run `node --test test/room-text-turn.test.mjs` for the focused schema
+fixtures.
+[Pi schema guide](schemas/room-text-turn-v1/README.md) · [Project specifications](.ai/specs/README.md#pi-room-text-turn-candidate) · [Documentation index](docs/README.md)
+
 [Project documentation](docs/README.md) · [Documentation requirements](.ai/specs/what/public-documentation.md)
 
 ## Current workspace context — 2026-11-20

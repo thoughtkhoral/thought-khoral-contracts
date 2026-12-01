@@ -1,5 +1,18 @@
 # ThoughtKhoral contracts specifications
 
+## Pi room text-turn candidate
+
+The local `pi-room-contract` candidate defines the unreleased
+`thought-khoral.room-text-turn.v1` payloads. The broker controls admission,
+transcript scope and result binding. The contract and focused fixture suite
+passed at `a6c7d00`.
+
+The profile defines submission, reservation, frozen input and terminal
+result. Authorization, leases and the browser admission response are broker
+API concerns. Existing room events carry the persisted reply.
+[Text-turn schema guide](../../schemas/room-text-turn-v1/README.md)
+[Workspace source and acceptance map](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/workspace-state.md)
+
 ## Current workspace state — 2026-11-20
 
 Conversation v1.1.0 is published at frozen source `f1c8621810c8c121c1aafc8e5a342d6626c4b843`; the TAR, lock, sidecar and all 156 payload hashes were verified from a fresh download. The source includes the approved fast-uri 3.1.9 correction and passing source/extracted tests and online audits. The original synthetic candidate keeps its immutable candidate metadata; v1.0 artifacts are unchanged.
