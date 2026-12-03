@@ -95,8 +95,9 @@ accepts AcceptedTurn or TaskView; shared definitions live in `turn.schema.json`.
 Vendor the complete directory so relative references resolve. Schema identifiers
 name artifacts; they do not imply a hosted schema-discovery service.
 
-`npm test` runs retained, conversation, additive defaults and candidate integrity suites. The conversation manifest
-names each wire schema or canonicalization case and supplies synthetic trusted
+`npm test` runs the retained room, conversation, additive defaults, Pi text-turn,
+and candidate integrity suites. The conversation manifest names each wire
+schema or canonicalization case and supplies synthetic trusted
 binding facts for semantic checks. Invalid fixtures must fail for their named
 reason. The verifier checks raw duplicate keys, scalar Unicode, integer tokens,
 byte limits, canonical digests, disclosure/authority bindings and replay
