@@ -1,17 +1,19 @@
 # ThoughtKhoral contracts specifications
 
+## Current applicability
+
+The released room and Codex artifacts remain the canonical compatibility
+baselines. The source tree includes the unreleased Pi room text-turn profile.
+[Workspace source and acceptance map](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/workspace-state.md)
+
 ## Pi room text-turn candidate
 
-The local `pi-room-contract` candidate defines the unreleased
-`thought-khoral.room-text-turn.v1` payloads. The broker controls admission,
-transcript scope and result binding. The contract and focused fixture suite
-passed at `a6c7d00`.
-
-The profile defines submission, reservation, frozen input and terminal
-result. Authorization, leases and the browser admission response are broker
-API concerns. Existing room events carry the persisted reply.
+The `thought-khoral.room-text-turn.v1` profile defines submission, reservation,
+frozen input and terminal result. The broker controls admission, transcript
+scope and result binding. Authorization, leases and the browser admission
+response are broker API concerns. Existing room events carry the persisted reply.
+The contract and focused fixture suite passed on candidate commit `a6c7d00`.
 [Text-turn schema guide](../../schemas/room-text-turn-v1/README.md)
-[Workspace source and acceptance map](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/workspace-state.md)
 
 ## Current workspace state — 2026-11-20
 
