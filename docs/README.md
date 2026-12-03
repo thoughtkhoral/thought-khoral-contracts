@@ -1,6 +1,6 @@
 # Contracts documentation
 
-[Current project applicability](../.ai/specs/README.md#current-applicability)
+[Current project applicability](../.ai/specs/README.md#current-applicability) · [Pi candidate scope and evidence](../.ai/specs/README.md#pi-room-text-turn-candidate)
 
 This index is maintained from the [documentation requirements](../.ai/specs/what/public-documentation.md).
 Use the [repository README](../README.md) for prerequisites, valid commands and
@@ -26,6 +26,7 @@ commits or enable a prepared command in a checkout that lacks its implementation
 | [Repository README](../README.md) | Purpose, maturity, prerequisites, valid commands, compatibility and source links. | [Source](../.ai/specs/what/public-documentation.md) |
 | [Protocol and compatibility](../protocol.md) | Versioned room and conversation interfaces, additive defaults, fixture semantics and immutable compatibility. | [Source](../.ai/specs/how/agent-conversation-profile.md) |
 | [Published release evidence](evidence/conversation-v1.1-publication-2026-11-20.json) | Exact tag/source/asset identities and fresh-download verification. | [Source](../.ai/specs/how/agent-conversation-profile.md) |
+| [Pi text-turn schema guide](../schemas/room-text-turn-v1/README.md) | Local candidate payloads and compatibility. | [Pi candidate specification](../.ai/specs/README.md#pi-room-text-turn-candidate) |
 
 ## Authoring and verification
 

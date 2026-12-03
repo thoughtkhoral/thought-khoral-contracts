@@ -3,9 +3,10 @@
 ## Implementation status
 
 The released room and Codex conversation artifacts govern canonical
-consumers. The separate Pi room-text-turn profile is on the local
-`pi-room-contract` candidate.
-[Project specifications](.ai/specs/README.md#current-applicability) · [Documentation index](docs/README.md)
+consumers. This repository also contains the unreleased Pi room text-turn
+profile for submission, reservation, frozen room context and terminal results.
+Run `node --test test/room-text-turn.test.mjs` for the focused schema fixtures.
+[Pi schema guide](schemas/room-text-turn-v1/README.md) · [Project specifications](.ai/specs/README.md#current-applicability) · [Documentation index](docs/README.md)
 
 [Project documentation](docs/README.md) · [Documentation requirements](.ai/specs/what/public-documentation.md)
 
@@ -94,8 +95,9 @@ accepts AcceptedTurn or TaskView; shared definitions live in `turn.schema.json`.
 Vendor the complete directory so relative references resolve. Schema identifiers
 name artifacts; they do not imply a hosted schema-discovery service.
 
-`npm test` runs retained, conversation, additive defaults and candidate integrity suites. The conversation manifest
-names each wire schema or canonicalization case and supplies synthetic trusted
+`npm test` runs the retained room, conversation, additive defaults, Pi text-turn,
+and candidate integrity suites. The conversation manifest names each wire
+schema or canonicalization case and supplies synthetic trusted
 binding facts for semantic checks. Invalid fixtures must fail for their named
 reason. The verifier checks raw duplicate keys, scalar Unicode, integer tokens,
 byte limits, canonical digests, disclosure/authority bindings and replay
