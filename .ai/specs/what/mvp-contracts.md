@@ -43,3 +43,7 @@ A future `thought-khoral.room.v2` protocol is a separate compatibility migration
 ## Explicit exclusions
 
 This project does not provide a shared runtime library, gateway implementation, user interface, persistence service, authentication provider, or platform deployment.
+
+## Multi-agent MVP extension
+
+Under [Decision 010](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/decisions/010-controlled-multi-agent-mvp.md), define a versioned contract for explicit agent-to-agent requests and correlated outcomes. Preserve room, requester, executor, and task attribution. Cover compatibility with retained human invocation and message delivery, plus fixtures for duplicate requests and mismatched task or room bindings.
