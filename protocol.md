@@ -1,5 +1,8 @@
 # ThoughtKhoral room protocol v1
 
+See [controlled multi-agent room v2](#controlled-multi-agent-room-v2) for
+the opt-in multi-agent contract candidate.
+
 The Pi candidate adds a separate HTTP text-turn profile. Pi replies appear as
 ordinary persisted room message events in the retained room protocol.
 [Pi payloads and fixtures](schemas/room-text-turn-v1/README.md)
@@ -18,6 +21,43 @@ The cited tests retain their original source identities; this documentation
 refresh adds no activation, publication or runtime acceptance.
 
 `n2n.room.v1` defines JSON-RPC 2.0 room requests and normalized, immutable room events. Every request has `jsonrpc: "2.0"`, a non-empty string `id`, a supported `method`, and object `params`. The connection-establishment request `session.authenticate` has only a non-empty `accessToken`; authenticated room-operation payloads include `contractVersion: "n2n.room.v1"`, UUID `requestId`, UUID `roomId`, and RFC 3339 `occurredAt`.
+
+## Controlled multi-agent room v2
+
+Clients explicitly negotiate WebSocket subprotocol `n2n.room.v2` and
+authenticate using the retained `session.authenticate` frame. A v2
+connection accepts retained v1 requests and the v2
+`agent.skill.invoke` request. The new method uses the v2 application
+envelope and carries the target agent UUID, skill slug, and bounded
+input. Its success result is `{ "taskId": "<uuid>" }`. An identical
+authorized retry returns the same task ID.
+
+The gateway publishes `agent.skill.requested` and a terminal
+`agent.skill.succeeded` or `agent.skill.failed` event. Each event includes
+the task and assigned agent IDs. A delegation also links its parent task,
+delegation request and brief source event. The request actor is the
+initiating human or delegating agent. The terminal actor identifies the
+assigned agent, including when the gateway closes a task before dispatch.
+
+Legacy connections receive the v1 projection in live delivery and replay.
+The room sequence orders both versions, so filtering v2 events can leave
+gaps in a v1 stream. A consumer must resume from its room cursor and accept
+the next visible event across those gaps. Historical events retain their
+original v1 envelope on v2 connections.
+
+The internal `agent-delegation.v1` profile defines the closed
+`delegation` object for an authenticated, lease-bound completion. The
+room gateway checks authorization, correlation and source visibility before
+creating a child task. Schema validation covers the shape of the submitted
+object and the resulting room events.
+
+Consumers pin the reviewed release containing both profiles and their
+referenced v1 schemas. Run `node --test test/multi-agent-mvp.test.mjs`
+to verify the candidate, including retained v1 fixture outcomes.
+[Contract specification](.ai/specs/how/controlled-multi-agent.md) ·
+[Room RPC schema](schemas/room-v2/rpc.schema.json) ·
+[Room event schema](schemas/room-v2/room-event.schema.json) ·
+[Delegation schema](schemas/agent-delegation-v1/delegation.schema.json)
 
 ## Methods
 
